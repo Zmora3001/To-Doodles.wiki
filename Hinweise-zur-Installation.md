@@ -1,0 +1,1 @@
+Eine Installationsdatei ist zur Zeit noch nicht verfügbar, bedeutet ein clonen des Repository und ausführen im jeweiligen Programm ist notwendig. In zukünftigen Updates wird die .exe hinzugefügt.
